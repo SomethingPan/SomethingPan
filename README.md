@@ -25,6 +25,7 @@
 ![Bash](https://img.shields.io/badge/Bash%20-white?style=for-the-badge&logo=GNU%20Bash&logoColor=black)
 ![Lua](https://img.shields.io/badge/Lua-%23000080?style=for-the-badge&logo=Lua&logoColor=White)
 ![Static Badge](https://img.shields.io/badge/Luau-white?style=for-the-badge&logo=Luau&logoColor=%2300A2FF)
+![Static Badge](https://img.shields.io/badge/HTML-black?style=for-the-badge&logo=HTML5&logoColor=%23E34F26)
 
 
 # Projects Im In 
