@@ -4,7 +4,7 @@
 
 <img width="250" height="250" alt="image" src="robloxchessboard.webp" />
 
-### Co Founder Of Gryonite
+### Co Founder Of Nothing
 
 </div>
 
@@ -28,6 +28,3 @@
 ![Static Badge](https://img.shields.io/badge/HTML-black?style=for-the-badge&logo=HTML5&logoColor=%23E34F26)
 
 
-# Projects Im In 
-
-### Gryonite
