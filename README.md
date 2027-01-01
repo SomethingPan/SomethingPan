@@ -4,7 +4,7 @@
 
 <img width="250" height="250" alt="image" src="robloxchessboard.webp" />
 
-### Co Founder Of Nothing
+### Owner of [LuaCat](https://codeberg.org/Luacat)
 
 </div>
 
