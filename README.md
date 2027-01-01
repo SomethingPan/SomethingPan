@@ -2,7 +2,7 @@
 
 # SomethingPan
 
-<img width="250" height="250" alt="image" src="robloxchessboard.webp" />
+<img width="500" height="250" alt="ZachStaring" src="ZachStaring2.jpg"/>
 
 ### Owner of [LuaCat](https://codeberg.org/Luacat)
 
